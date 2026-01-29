@@ -13,7 +13,7 @@ async function generateJoke() {
     },
   }
 
-  const res = await fetch('https://icanhazdadjoke.com', config)
+  const res = await fetch('https://google.com', config)
 
   const data = await res.json()
 
